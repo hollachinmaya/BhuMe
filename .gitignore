@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment (managed by uv)
+.venv/
+
+# Data files — large rasters & GeoJSON not tracked in git
+# (download from hiring.bhume.in → Get started)
+data/*/imagery.tif
+data/*/boundaries.tif
+data/*/input.geojson
+data/*/example_truths.geojson
+
+# Keep predictions.geojson (our output — required for submission)
+!data/*/predictions.geojson
+!data/*/predictions_stage2.geojson
+
+# Generated outputs / scratch
+output/
+patch_example.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
